@@ -1,0 +1,23 @@
+UPLOAD INSTRUCTIONS — GITHUB PAGES
+
+Step 1: Extract this ZIP on your computer.
+Step 2: In your GitHub repo, upload these files/folders from INSIDE this folder:
+   ✓  index.html
+   ✓  assets/        (the whole folder — 54 files inside)
+   ✓  .nojekyll      (important! may be hidden — enable "show hidden files" on Mac/Windows)
+   ✓  README.md
+
+⚠️  DO NOT upload the outer folder itself.
+    The GitHub repo root must look like:
+    /  index.html
+    /  assets/
+    /  .nojekyll
+    /  README.md
+
+Step 3: After uploading, go to Settings → Pages → Source = Deploy from branch (main/root).
+Step 4: Wait ~60 seconds, then visit your Pages URL.
+
+Troubleshooting images still broken?
+→ Make sure the assets/ folder is uploaded (not just index.html)
+→ Make sure .nojekyll is uploaded (it may be hidden on Mac — press Cmd+Shift+.)
+→ Hard-refresh the browser: Ctrl+Shift+R (Windows) / Cmd+Shift+R (Mac)

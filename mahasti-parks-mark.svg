@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+<rect width="180" height="180" rx="44" fill="#173F35"/>
+<path d="M34 111c40-6 67-31 82-73 14 39 33 64 64 78-45 15-94 14-146-5Z" fill="#E7F2EA"/>
+<path d="M25 126c50 24 96 26 136 0" fill="none" stroke="#B31B1B" stroke-width="12" stroke-linecap="round"/>
+<text x="90" y="83" text-anchor="middle" font-size="43" font-family="Georgia,serif" font-weight="800" fill="#fff">MY</text>
+</svg>
